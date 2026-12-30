@@ -1,9 +1,9 @@
 {
   "version": "1.0",
-  "updated_at_utc": "2026-12-03T05:44:10Z",
-  "primary_url": "https://86.57.216.9:9443",
+  "updated_at_utc": "2026-12-30T15:27:32Z",
+  "primary_url": "https://error code: 502:9443",
   "domain_url": null,
   "lan_url": "https://192.168.100.80:9443",
   "tailscale_url": "https://klass-server.tail48c9dc.ts.net",
-  "web_socket_url": "wss://86.57.216.9:9443/hub/"
+  "web_socket_url": "wss://error code: 502:9443/hub/"
 }
